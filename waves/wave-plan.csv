@@ -1,0 +1,5 @@
+Wave,Application,Environment,6R_Strategy,Source_Platform,Target_Azure_Service,Target_Region,Cutover_Window_UTC,Owner,Dependency_Group
+Wave-0,Internal-Wiki,Dev,Rehost,VMware-vSphere,Azure-VM-B4ms,centralindia,Saturday 02:00-04:00,Platform-Team,DG-01
+Wave-1,Customer-Portal,Prod,Replatform,IIS-OnPrem,Azure-App-Service-P1v3,centralindia,Saturday 01:00-04:00,Web-Squad,DG-02
+Wave-2,Core-Billing-DB,Prod,Replatform,SQL-Server-2019,Azure-SQL-MI,centralindia,Sunday 00:00-04:00,Data-Platform,DG-03
+Wave-3,Payment-Gateway,Prod,Refactor,K8s-OnPrem,Azure-AKS-Private,centralindia,Sunday 01:00-05:00,Payments-SRE,DG-04
